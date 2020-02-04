@@ -46,3 +46,17 @@ https://github.com/MattiaRacca/franka_more_controllers/
 https://github.com/rickstaa/panda_autograsp
 https://github.com/hansman/dynamic-movement-primitives
 https://github.com/User-TGK/franka_robot_control
+
+
+#################################
+
+Controller links
+
+https://github.com/ros-controls/ros_control/wiki
+http://wiki.ros.org/ros_control?distro=kinetic
+https://github.com/frankaemika/franka_ros/tree/kinetic-devel/franka_example_controllers (how do these work, understand these, then use these. later on develop hybrid one)
+
+https://roscon.ros.org/2014/wp-content/uploads/2014/07/ros_control_an_overview.pdf
+https://vimeo.com/187696094
+
+Work through ros commands: http://wiki.ros.org/controller_manager?distro=kinetic
