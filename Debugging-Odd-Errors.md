@@ -17,9 +17,14 @@ This issue stemmed from the fact that for python, I use virtual environments tha
 franka_ros_interface requires the python package `numpy-quaternion` (which itself suggests the use of `numba`). On one machine I was able to easily install both via: `pip install numpy-quaternion numba`. However, on one machine when I simply did `$ pip install numpy-quaternion` it would install version numpy_quaternion-2019.12.11.22.25.52 which would segfault when imported. So I tried an older version via: `pip install numpy-quaternion==2018.12.24.11.8.55` for some reason this instead installed the most recent version, numpy-quaternion-2019.12.28.19.58.50. This allowed me to import properly. 
 
 ## MoveIt Installation
+Many of the existing packages in the Panda setup require MoveIt. So for now, we will install it, even though we do not intend to use it as a our primary planner or simulator. We hope to remove the dependency eventually. As quick note, on a computer I had previous used for development I found it necessary to completely remove any previous FCL, Octomap and MoveIt installations in order for a `catkin build` on my MoveIt Installation to work. 
 
-As quick note, on a computer I had previous used for development I found it necessary to completely remove any previous FCL, Octomap and MoveIt installations in order for a `catkin build` on my MoveIt Installation to work. 
-
+Please follow their build from source [installation instructions](https://moveit.ros.org/install/source/). Clone the following packages in your catkin environment: 
+```
+$ git clone https://github.com/ros-planning/panda_moveit_config.git
+$ cd panda_moveit_config 
+$ git checkout kinetic-devel 
+```
 ## Realtime Kernel with Nvida
 
 As mentioned on the Franka Emika [website](https://frankaemika.github.io/docs/installation_linux.html), realtime kernels are not compatible with Nvida drivers.  You can check your Nvida driver version via: 
