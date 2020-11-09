@@ -1,3 +1,3 @@
-(TODO: explain setup of wiki and mention a few key points)
+This wiki provides an installation and usage guide for the Franka Emika Panda, following the setup used in the MCubeLab. The first two sections detail the hardware and software setups, respectively. For hardware, we attempted to include as much information as possible to replicate the same environment. Following the setup (or if the system is already setup), the "Booting Up" section include a how-to guide for starting with the Panda. The example uses section will hopefully be filled in soon. 
 
-Under IPv4 Setting, switch the "Method" to "Manual". Set the address to 172.16.0.1 and the netmask to 24.
+The wiki is currently under a lot of development. For questions, comments or corrections, talk to Rachel. 
