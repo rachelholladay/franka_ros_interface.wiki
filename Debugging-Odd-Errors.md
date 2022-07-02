@@ -37,3 +37,7 @@ And remove all of them via:
 ```$ sudo apt-get purge nvidia* ```
 
 Through the kernel installation process (and debugging) I found to helpful to list (and sometimes remove) kernels. In particular, I found the "Remove Old Kernels via DPKG" of this [page](http://ubuntuhandbook.org/index.php/2016/05/remove-old-kernels-ubuntu-16-04/) useful. 
+
+## Getting Locked out of Desk
+
+If the password to to Franka desk has been lost or forgotten for whatever reason, you can reset the admin password using [this instructions](https://www.franka-community.de/t/reset-admin-password-or-reset-to-factory-settings/184) on the Franka community forum. 
