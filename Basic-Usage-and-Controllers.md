@@ -1,0 +1,1 @@
+Here we will assume the robot hardware and software have been fully set-up and the robot is booted and connected. 
